@@ -957,5 +957,68 @@
     "title": "Verkauf von Contitech naht: Korbach soll gute Perspektive haben",
     "primary_category": "plants",
     "sent_at": "2026-12-03T18:10:51.507146+00:00"
+  },
+  {
+    "message_id": 212,
+    "article_url": "https://www.continental.com/en/press/press-releases/cdp-climate-rating/",
+    "title": "Continental Earns CDP Climate Rating of “A”",
+    "primary_category": "tires",
+    "sent_at": "2026-12-11T08:28:47.716131+00:00"
+  },
+  {
+    "message_id": 213,
+    "article_url": "https://iol.co.za/capetimes/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
+    "title": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis",
+    "primary_category": "plants",
+    "sent_at": "2026-12-11T08:28:50.718750+00:00"
+  },
+  {
+    "message_id": 214,
+    "article_url": "https://fm.co.za/features/2026-12-09-continental-closure-a-blowout-for-south-african-tyre-manufacturing/",
+    "title": "Continental closure a blowout for South African tyre manufacturing | Financial Mail",
+    "primary_category": "plants",
+    "sent_at": "2026-12-11T08:28:52.555919+00:00"
+  },
+  {
+    "message_id": 215,
+    "article_url": "https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa/",
+    "title": "Levi's closure adds to growing manufacturing jobs crisis in South Africa",
+    "primary_category": "people",
+    "sent_at": "2026-12-11T08:28:54.336253+00:00"
+  },
+  {
+    "message_id": 216,
+    "article_url": "https://theherald.co.za/opinion/2026-12-09-policies-needed-to-save-jobs-and-create-employment/",
+    "title": "Potential Orion and Continental shutdowns push Eastern Cape auto hub to the brink | The Herald",
+    "primary_category": "people",
+    "sent_at": "2026-12-11T08:28:55.884034+00:00"
+  },
+  {
+    "message_id": 217,
+    "article_url": "https://wisevoter.com/world/us/2026/12/09/pentagon-fortress-base-self-sufficiency-plan",
+    "title": "Pentagon Unveils FORTRESS Plan Requiring 90-Day Self-Sufficiency for Continental U.S. Bases",
+    "primary_category": "company",
+    "sent_at": "2026-12-11T08:28:57.659698+00:00"
+  },
+  {
+    "message_id": 218,
+    "article_url": "https://reifenpresse.de/2026/12/09/mehrere-conti-reifenlinien-fuer-bmws-neuen-i3-freigegeben/",
+    "title": "Mehrere Conti-Reifenlinien für BMWs neuen i3 freigegeben",
+    "primary_category": "tires",
+    "sent_at": "2026-12-11T08:29:01.365190+00:00"
+  },
+  {
+    "message_id": 219,
+    "article_url": "https://reifenpresse.de/2026/12/03/continental-will-luecke-im-sortiment-mit-hoosier-racing-tire-reifen-schliessen/",
+    "title": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen",
+    "primary_category": "tires",
+    "sent_at": "2026-12-11T08:29:04.976204+00:00"
+  },
+  {
+    "message_id": 220,
+    "article_url": "https://reifenpresse.de/2026/12/07/auch-frauke-wieckberg-verlaesst-vergoelst-geschaeftsfuehrung-neue-doppelspitze/",
+    "title": "Auch Frauke Wieckberg verlässt Vergölst-Geschäftsführung – Neue Doppelspitze",
+    "primary_category": "tires",
+    "sent_at": "2026-12-11T08:29:08.599212+00:00"
   }
 ]

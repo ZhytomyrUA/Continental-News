@@ -3593,5 +3593,250 @@
       "title_tokens:contitech gute haben korbach naht perspektive soll verkauf",
       "url:https://hna.de/lokales/frankenberg/korbach-ort55370/verkauf-von-contitech-naht-korbach-soll-gute-perspektive-haben-94621812.html"
     ]
+  },
+  {
+    "article_url": "https://www.continental.com/en/press/press-releases/cdp-climate-rating/",
+    "title": "Continental Earns CDP Climate Rating of “A”",
+    "source_name": "Continental",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental has achieved the highest possible score of “A” in the latest climate rating by the independent environmental organization CDP, improving on last year’s “A-” rating. This puts Continental in CDP’s highest category, “Leadership.” The rating reflects, among other factors, the company’s progress in reducing greenhouse gas emissions, its complete phase-out of coal and heavy fuel oil in tire production and its transparent reporting on climate-related risks, opportunities and actions. Greenhouse gas emissions per metric ton of tire production reduced by around 70 percent since 2019",
+    "summary_de": "",
+    "article_text": "Greenhouse gas emissions per metric ton of tire production reduced by around 70 percent since 2019",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "sent_at": "2026-12-11T08:28:47.716131+00:00",
+    "message_id": 212,
+    "dedup_keys": [
+      "title:continental earns cdp climate rating of a",
+      "title_tokens:climate earns rating",
+      "url:https://continental.com/en/press/press-releases/cdp-climate-rating"
+    ]
+  },
+  {
+    "article_url": "https://iol.co.za/capetimes/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
+    "title": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis",
+    "source_name": "IOL",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis IOL Levi Strauss & Co. is closing its Epping manufacturing facility in Cape Town, affecting about 400 workers. The decision comes as Continental considers ending tyre production in Gqeberha, putting another 950 jobs at risk.",
+    "summary_de": "",
+    "article_text": "Levi Strauss & Co. is closing its Epping manufacturing facility in Cape Town, affecting about 400 workers. The decision comes as Continental considers ending tyre production in Gqeberha, putting another 950 jobs at risk.",
+    "published_at": "2026-12-06T13:00:00+00:00",
+    "sent_at": "2026-12-11T08:28:50.718750+00:00",
+    "message_id": 213,
+    "dedup_keys": [
+      "title:levi's epping closure adds to south africa's manufacturing jobs crisis",
+      "title_tokens:adds africa closure crisis epping jobs levi manufacturing south",
+      "url:https://iol.co.za/capetimes/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis"
+    ]
+  },
+  {
+    "article_url": "https://fm.co.za/features/2026-12-09-continental-closure-a-blowout-for-south-african-tyre-manufacturing/",
+    "title": "Continental closure a blowout for South African tyre manufacturing | Financial Mail",
+    "source_name": "Financial Mail",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Continental closure a blowout for South African tyre manufacturing Financial Mail Continental’s impending closure of its Gqeberha plant is about more than 950 lost jobs; it’s a devastating blow to families and the Eastern Cape’s industrial base At least one Continental shopfloor worker is dumbfounded at the retrenchment process playing out at the Eastern Cape tyre manufacturer. “Imagine arriving at work on a Friday morning only to be met by closed gates manned from inside by heavily armed security company personnel, with some milling around the company parking lot,” he tells the FM. The 45-year-old has worked at Continental for close to 10 years. On November 20, he was among the 950 workers at the company’s Gqeberha tyre manufacturing plant to receive a section 189 notice, warning of the possible retrenchment of workers and imminent shutdown of the plant, which has operated since 1947.",
+    "summary_de": "",
+    "article_text": "Continental’s impending closure of its Gqeberha plant is about more than 950 lost jobs; it’s a devastating blow to families and the Eastern Cape’s industrial base At least one Continental shopfloor worker is dumbfounded at the retrenchment process playing out at the Eastern Cape tyre manufacturer. “Imagine arriving at work on a Friday morning only to be met by closed gates manned from inside by heavily armed security company personnel, with some milling around the company parking lot,” he tells the FM. The 45-year-old has worked at Continental for close to 10 years. On November 20, he was among the 950 workers at the company’s Gqeberha tyre manufacturing plant to receive a section 189 notice, warning of the possible retrenchment of workers and imminent shutdown of the plant, which has operated since 1947.",
+    "published_at": "2026-12-09T23:00:00+00:00",
+    "sent_at": "2026-12-11T08:28:52.555919+00:00",
+    "message_id": 214,
+    "dedup_keys": [
+      "title:continental closure a blowout for south african tyre manufacturing financial mail",
+      "title_tokens:african blowout closure financial mail manufacturing south tyre",
+      "url:https://fm.co.za/features/2026-12-09-continental-closure-a-blowout-for-south-african-tyre-manufacturing"
+    ]
+  },
+  {
+    "article_url": "https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa/",
+    "title": "Levi's closure adds to growing manufacturing jobs crisis in South Africa",
+    "source_name": "IOL",
+    "primary_category": "people",
+    "categories": [
+      "plants",
+      "people"
+    ],
+    "plant": null,
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Levi's closure adds to growing manufacturing jobs crisis in South Africa IOL Manufacturing giants Levi's and Continental AG expect severe job losses as cheap imports clamp on operations.",
+    "summary_de": "",
+    "article_text": "Manufacturing giants Levi's and Continental AG expect severe job losses as cheap imports clamp on operations.",
+    "published_at": "2026-12-05T12:08:51+00:00",
+    "sent_at": "2026-12-11T08:28:54.336253+00:00",
+    "message_id": 215,
+    "dedup_keys": [
+      "title:levi's closure adds to growing manufacturing jobs crisis in south africa",
+      "title_tokens:adds africa closure crisis growing jobs levi manufacturing south",
+      "url:https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa"
+    ]
+  },
+  {
+    "article_url": "https://theherald.co.za/opinion/2026-12-09-policies-needed-to-save-jobs-and-create-employment/",
+    "title": "Potential Orion and Continental shutdowns push Eastern Cape auto hub to the brink | The Herald",
+    "source_name": "HeraldLIVE",
+    "primary_category": "people",
+    "categories": [
+      "plants",
+      "people"
+    ],
+    "plant": null,
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Potential Orion and Continental shutdowns push Eastern Cape auto hub to the brink HeraldLIVE Potential factory closures by Orion Engineered Carbons and Continental are threatening Nelson Mandela Bay's automotive heartland, placing thousands of jobs at risk and p…",
+    "summary_de": "",
+    "article_text": "Potential factory closures by Orion Engineered Carbons and Continental are threatening Nelson Mandela Bay's automotive heartland, placing thousands of jobs at risk and p…",
+    "published_at": "2026-12-09T04:21:05+00:00",
+    "sent_at": "2026-12-11T08:28:55.884034+00:00",
+    "message_id": 216,
+    "dedup_keys": [
+      "title:potential orion and continental shutdowns push eastern cape auto hub to the brink the herald",
+      "title_tokens:auto brink cape eastern herald orion potential push shutdowns",
+      "url:https://theherald.co.za/opinion/2026-12-09-policies-needed-to-save-jobs-and-create-employment"
+    ]
+  },
+  {
+    "article_url": "https://wisevoter.com/world/us/2026/12/09/pentagon-fortress-base-self-sufficiency-plan",
+    "title": "Pentagon Unveils FORTRESS Plan Requiring 90-Day Self-Sufficiency for Continental U.S. Bases",
+    "source_name": "Wisevoter",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Pentagon Unveils FORTRESS Plan Requiring 90-Day Self-Sufficiency for Continental U.S. Bases Wisevoter The Pentagon has not released a cost estimate or timeline for the initiative, which folds in an existing commercial manufacturing program.",
+    "summary_de": "",
+    "article_text": "The Pentagon has not released a cost estimate or timeline for the initiative, which folds in an existing commercial manufacturing program.",
+    "published_at": "2026-12-09T17:31:49+00:00",
+    "sent_at": "2026-12-11T08:28:57.659698+00:00",
+    "message_id": 217,
+    "dedup_keys": [
+      "title:pentagon unveils fortress plan requiring 90-day self-sufficiency for continental u s bases",
+      "title_tokens:bases fortress pentagon plan requiring self sufficiency unveils",
+      "url:https://isevoter.com/world/us/2026/12/09/pentagon-fortress-base-self-sufficiency-plan"
+    ]
+  },
+  {
+    "article_url": "https://reifenpresse.de/2026/12/09/mehrere-conti-reifenlinien-fuer-bmws-neuen-i3-freigegeben/",
+    "title": "Mehrere Conti-Reifenlinien für BMWs neuen i3 freigegeben",
+    "source_name": "Reifenpresse.de",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Mehrere Conti-Reifenlinien für BMWs neuen i3 freigegeben Reifenpresse.de Continental hat für den neuen BMW i3 Erstausrüstungsfreigaben für mehrere Reifenlinien erhalten. Das rein elektrisch angetriebene Fahrzeug wird ab Werk",
+    "summary_de": "",
+    "article_text": "Continental hat für den neuen BMW i3 Erstausrüstungsfreigaben für mehrere Reifenlinien erhalten. Das rein elektrisch angetriebene Fahrzeug wird ab Werk",
+    "published_at": "2026-12-09T13:56:16+00:00",
+    "sent_at": "2026-12-11T08:29:01.365190+00:00",
+    "message_id": 218,
+    "dedup_keys": [
+      "title:mehrere conti-reifenlinien für bmws neuen i3 freigegeben",
+      "title_tokens:bmws conti freigegeben mehrere neuen reifenlinien",
+      "url:https://reifenpresse.de/2026/12/09/mehrere-conti-reifenlinien-fuer-bmws-neuen-i3-freigegeben"
+    ]
+  },
+  {
+    "article_url": "https://reifenpresse.de/2026/12/03/continental-will-luecke-im-sortiment-mit-hoosier-racing-tire-reifen-schliessen/",
+    "title": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen",
+    "source_name": "Reifenpresse.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen Reifenpresse.de Wenn es einen Reifenhersteller gibt, der mittlerweile synonym für die Essen Motor Show steht, dann ist es sicherlich Continental. Nicht nur, dass der deutsche Hersteller vor Ort seit Langem immer wieder gemeinsam mit renommierten Tuningpartnern auftritt und damit ein Ausrufezeichen hinter seine Akzeptanz als UHP-Reifenanbieter setzt. Continental nutzt diese Plattform gleichsam auch unbeeinträchtigt von Marktbegleitern – neben Continental waren nur drei weitere Reifenhersteller vor Ort – für die eigene Kommunikation in Sachen Reifen, Tuning und Tuningkompetenz.",
+    "summary_de": "",
+    "article_text": "Wenn es einen Reifenhersteller gibt, der mittlerweile synonym für die Essen Motor Show steht, dann ist es sicherlich Continental. Nicht nur, dass der deutsche Hersteller vor Ort seit Langem immer wieder gemeinsam mit renommierten Tuningpartnern auftritt und damit ein Ausrufezeichen hinter seine Akzeptanz als UHP-Reifenanbieter setzt. Continental nutzt diese Plattform gleichsam auch unbeeinträchtigt von Marktbegleitern – neben Continental waren nur drei weitere Reifenhersteller vor Ort – für die eigene Kommunikation in Sachen Reifen, Tuning und Tuningkompetenz.",
+    "published_at": "2026-12-03T10:07:38+00:00",
+    "sent_at": "2026-12-11T08:29:04.976204+00:00",
+    "message_id": 219,
+    "dedup_keys": [
+      "title:continental will lücke im sortiment mit hoosier-racing-tire-reifen schließen",
+      "title_tokens:hoosier lücke racing reifen schließen sortiment tire will",
+      "url:https://reifenpresse.de/2026/12/03/continental-will-luecke-im-sortiment-mit-hoosier-racing-tire-reifen-schliessen"
+    ]
+  },
+  {
+    "article_url": "https://reifenpresse.de/2026/12/07/auch-frauke-wieckberg-verlaesst-vergoelst-geschaeftsfuehrung-neue-doppelspitze/",
+    "title": "Auch Frauke Wieckberg verlässt Vergölst-Geschäftsführung – Neue Doppelspitze",
+    "source_name": "Reifenpresse.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [
+      "management"
+    ],
+    "event_key": "",
+    "summary": "Auch Frauke Wieckberg verlässt Vergölst-Geschäftsführung – Neue Doppelspitze Reifenpresse.de Nachdem wir Mitte vergangener Woche exklusiv über Veränderungen in der Geschäftsführung der Vergölst GmbH berichtet hatten, bestätigt die Continental-Handelstochter nun auf Nachfrage der NEUE REIFENZEITUNG, dass sich – neben dem Finanzgeschäftsführer Andreas Exeler – auch Geschäftsführerin Frauke Wieckberg neuen Aufgaben zuwenden und Vergölst verlassen wird.",
+    "summary_de": "",
+    "article_text": "Nachdem wir Mitte vergangener Woche exklusiv über Veränderungen in der Geschäftsführung der Vergölst GmbH berichtet hatten, bestätigt die Continental-Handelstochter nun auf Nachfrage der NEUE REIFENZEITUNG, dass sich – neben dem Finanzgeschäftsführer Andreas Exeler – auch Geschäftsführerin Frauke Wieckberg neuen Aufgaben zuwenden und Vergölst verlassen wird.",
+    "published_at": "2026-12-07T07:00:28+00:00",
+    "sent_at": "2026-12-11T08:29:08.599212+00:00",
+    "message_id": 220,
+    "dedup_keys": [
+      "title:auch frauke wieckberg verlässt vergölst-geschäftsführung neue doppelspitze",
+      "title_tokens:auch doppelspitze frauke geschäftsführung neue vergölst verlässt wieckberg",
+      "url:https://reifenpresse.de/2026/12/07/auch-frauke-wieckberg-verlaesst-vergoelst-geschaeftsfuehrung-neue-doppelspitze"
+    ]
   }
 ]
