@@ -4041,5 +4041,54 @@
       "title_tokens:aktie erhält freigaben neuen",
       "url:https://ad-hoc-news.de/boerse/news/corporate-news/continental-aktie-erhaelt-bmw-freigaben-fuer-neuen-i3/70662386"
     ]
+  },
+  {
+    "article_url": "https://www.constructionequipment.com/equipment-maintenance-and-repair/article/55422117/continental-sensor-ready-tire-line",
+    "title": "Continental Tires Expands Sensor-Ready Tire Choices",
+    "source_name": "Construction Equipment",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [
+      "management"
+    ],
+    "event_key": "",
+    "summary": "Continental Tires Expands Sensor-Ready Tire Choices Construction Equipment Fleets can buy two more models in two sizes for improved monitoring and lifecycle management.",
+    "summary_de": "",
+    "article_text": "Fleets can buy two more models in two sizes for improved monitoring and lifecycle management.",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "sent_at": "2026-12-12T08:42:23.981502+00:00",
+    "message_id": 234,
+    "dedup_keys": [
+      "title:continental tires expands sensor-ready tire choices",
+      "title_tokens:choices expands ready sensor tire tires",
+      "url:https://constructionequipment.com/equipment-maintenance-and-repair/article/55422117/continental-sensor-ready-tire-line"
+    ]
+  },
+  {
+    "article_url": "https://en.antaranews.com/amp/news/448719/continental-puts-crosscontact-a-t-to-the-test-across-three-countries-with-explorer-mike-horn",
+    "title": "Continental Puts CrossContact A/T² to the Test Across Three Countries with Explorer Mike Horn",
+    "source_name": "ANTARA News",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Puts CrossContact A/T² to the Test Across Three Countries with Explorer Mike Horn ANTARA News Continental APAC has partnered with world-renowned explorer Mike Horn to demonstrate the capabilities of its newly launched all-terrain tyre CrossContact ...",
+    "summary_de": "",
+    "article_text": "Continental APAC has partnered with world-renowned explorer Mike Horn to demonstrate the capabilities of its newly launched all-terrain tyre CrossContact ...",
+    "published_at": "2026-12-09T07:25:34+00:00",
+    "sent_at": "2026-12-12T08:42:26.877546+00:00",
+    "message_id": 235,
+    "dedup_keys": [
+      "title:continental puts crosscontact a t² to the test across three countries with explorer mike horn",
+      "title_tokens:across countries crosscontact explorer horn mike puts test three with",
+      "url:https://en.antaranews.com/amp/news/448719/continental-puts-crosscontact-a-t-to-the-test-across-three-countries-with-explorer-mike-horn"
+    ]
   }
 ]
