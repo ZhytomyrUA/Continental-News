@@ -3838,5 +3838,208 @@
       "title_tokens:auch doppelspitze frauke geschäftsführung neue vergölst verlässt wieckberg",
       "url:https://reifenpresse.de/2026/12/07/auch-frauke-wieckberg-verlaesst-vergoelst-geschaeftsfuehrung-neue-doppelspitze"
     ]
+  },
+  {
+    "article_url": "https://wisevoter.com/world/za/2026/12/11/parliament-dtic-briefing-tyre-plant-closures",
+    "title": "Parliament Seeks DTIC Briefing as Tyre Plant Closures Deepen Manufacturing Decline",
+    "source_name": "Wisevoter",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Parliament Seeks DTIC Briefing as Tyre Plant Closures Deepen Manufacturing Decline Wisevoter Orion Engineered Carbons is considering ceasing manufacturing at its Gqeberha plant after Goodyear's Kariega closure and Continental's exit.",
+    "summary_de": "",
+    "article_text": "Orion Engineered Carbons is considering ceasing manufacturing at its Gqeberha plant after Goodyear's Kariega closure and Continental's exit.",
+    "published_at": "2026-12-11T10:04:14+00:00",
+    "sent_at": "2026-12-12T08:18:40.762493+00:00",
+    "message_id": 226,
+    "dedup_keys": [
+      "title:parliament seeks dtic briefing as tyre plant closures deepen manufacturing decline",
+      "title_tokens:briefing closures decline deepen dtic manufacturing parliament plant seeks tyre",
+      "url:https://isevoter.com/world/za/2026/12/11/parliament-dtic-briefing-tyre-plant-closures"
+    ]
+  },
+  {
+    "article_url": "https://www.kalkine.co.in/article/technology/continental-controls-limited-bse531460-signs-master-purchase-agreement-for-autonomous-ground-vehicle-technology-and-indian-manufacturing-rights",
+    "title": "Continental Controls (BSE:531460) Signs Robotics and UGV Technology Agreement",
+    "source_name": "Kalkine India",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Controls (BSE:531460) Signs Robotics and UGV Technology Agreement Kalkine India Continental Controls Limited executed a Master Purchase Agreement on 4 December 2026 to acquire two prototype unmanned ground vehicles with software, technology transfer and Indian manufacturing rights for USD 500,000.",
+    "summary_de": "",
+    "article_text": "Continental Controls Limited executed a Master Purchase Agreement on 4 December 2026 to acquire two prototype unmanned ground vehicles with software, technology transfer and Indian manufacturing rights for USD 500,000.",
+    "published_at": "2026-12-07T10:09:00+00:00",
+    "sent_at": "2026-12-12T08:18:42.889302+00:00",
+    "message_id": 227,
+    "dedup_keys": [
+      "title:continental controls bse 531460 signs robotics and ugv technology agreement",
+      "title_tokens:531460 agreement controls robotics signs technology",
+      "url:https://kalkine.co.in/article/technology/continental-controls-limited-bse531460-signs-master-purchase-agreement-for-autonomous-ground-vehicle-technology-and-indian-manufacturing-rights"
+    ]
+  },
+  {
+    "article_url": "https://avi-go.com/news/articles/d9ee521a60c0b1c0c66aa04dc534de69",
+    "title": "Continental Aerospace Technologies Acquires Penn Yan Aero, Piston Engine Overhaul Specialist | AviNews",
+    "source_name": "Avi-Go",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [
+      "investment"
+    ],
+    "event_key": "",
+    "summary": "Continental Aerospace Technologies Acquires Penn Yan Aero, Piston Engine Overhaul Specialist Avi-Go The deal shows engine makers moving to own independent overhaul capacity, tying piston-engine aftermarket service for general aviation owners more closely to the original manufacturer's network.",
+    "summary_de": "",
+    "article_text": "The deal shows engine makers moving to own independent overhaul capacity, tying piston-engine aftermarket service for general aviation owners more closely to the original manufacturer's network.",
+    "published_at": "2026-12-07T18:46:05.858000+00:00",
+    "sent_at": "2026-12-12T08:18:48.499424+00:00",
+    "message_id": 228,
+    "dedup_keys": [
+      "title:continental aerospace technologies acquires penn yan aero piston engine overhaul specialist avinews",
+      "title_tokens:acquires aero aerospace avinews engine overhaul penn piston specialist technologies",
+      "url:https://avi-go.com/news/articles/d9ee521a60c0b1c0c66aa04dc534de69"
+    ]
+  },
+  {
+    "article_url": "https://finance.biggo.com/news/c142bc6e-9084-4cf7-9756-0e216943e016",
+    "title": "Continental Tires Powers Volkswagen EV to 1,278 km Run — 7.51 kWh per 100 km — BigGo Finance",
+    "source_name": "BigGo Finance",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tires Powers Volkswagen EV to 1,278 km Run — 7.51 kWh per 100 km BigGo Finance Continental Tires has demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires co-developed with Volkswagen.…",
+    "summary_de": "",
+    "article_text": "Continental Tires has demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires co-developed with Volkswagen.…",
+    "published_at": "2026-12-03T01:57:02+00:00",
+    "sent_at": "2026-12-12T08:18:52.271277+00:00",
+    "message_id": 229,
+    "dedup_keys": [
+      "title:continental tires powers volkswagen ev to 1 278 km run 7 51 kwh per 100 km biggo finance",
+      "title_tokens:biggo finance powers tires volkswagen",
+      "url:https://finance.biggo.com/news/c142bc6e-9084-4cf7-9756-0e216943e016"
+    ]
+  },
+  {
+    "article_url": "https://www.mk.co.kr/en/business/12224848",
+    "title": "Continental Tires Help Volkswagen EV Set 7.51 kWh per 100 km Efficiency Record - MK",
+    "source_name": "매일경제",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tires Help Volkswagen EV Set 7.51 kWh per 100 km Efficiency Record 매일경제 Continental Tires demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires it developed with Volkswagen. The company said Dec. 3 that the tires helped Volkswage..",
+    "summary_de": "",
+    "article_text": "Continental Tires demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires it developed with Volkswagen. The company said Dec. 3 that the tires helped Volkswage..",
+    "published_at": "2026-12-03T01:29:03+00:00",
+    "sent_at": "2026-12-12T08:18:57.812749+00:00",
+    "message_id": 230,
+    "dedup_keys": [
+      "title:continental tires help volkswagen ev set 7 51 kwh per 100 km efficiency record - mk",
+      "title_tokens:efficiency help record tires volkswagen",
+      "url:https://mk.co.kr/en/business/12224848"
+    ]
+  },
+  {
+    "article_url": "https://biz.heraldcorp.com/article/10958103",
+    "title": "Continental Tire helps Volkswagen electric concept car set world record",
+    "source_name": "헤럴드경제",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tire helps Volkswagen electric concept car set world record 헤럴드경제 Continental Tire said Thursday it contributed custom concept tire technology to help Volkswagen's electric concept car Mission Efficiency set a world recor",
+    "summary_de": "",
+    "article_text": "Continental Tire said Thursday it contributed custom concept tire technology to help Volkswagen's electric concept car Mission Efficiency set a world recor",
+    "published_at": "2026-12-03T03:51:15+00:00",
+    "sent_at": "2026-12-12T08:19:03.727311+00:00",
+    "message_id": 231,
+    "dedup_keys": [
+      "title:continental tire helps volkswagen electric concept car set world record",
+      "title_tokens:concept electric helps record tire volkswagen world",
+      "url:https://biz.heraldcorp.com/article/10958103"
+    ]
+  },
+  {
+    "article_url": "https://reifenpresse.de/2026/12/08/branche-unter-druck-continental-bietet-antworten-beim-lkw-presseabend/",
+    "title": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend",
+    "source_name": "Reifenpresse.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [
+      "management"
+    ],
+    "event_key": "",
+    "summary": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend Reifenpresse.de Die Transport- und Logistikbranche steht unter massivem wirtschaftlichem Druck. Beim Continental-Lkw-Presseabend des deutschen Reifenersatzgeschäftes vergangene Woche in Hannover umriss Mirco Brodthage, Leiter des entsprechenden Bereichs bei dem Hersteller in Deutschland, die Lage des Güterverkehrs – und zeigte auf, welchen Beitrag ein konsequentes Reifenmanagement für Wirtschaftlichkeit, Sicherheit und Ressourcenschonung leisten kann. Für Speditionen und Logistikdienstleister lautet die tägliche Kernfrage, wie sich der Betrieb wirtschaftlich organisieren lässt, ohne Abstriche bei Sicherheit und Zuverlässigkeit zu machen – eine Frage, auf die Continental Antworten parat hat.",
+    "summary_de": "",
+    "article_text": "Die Transport- und Logistikbranche steht unter massivem wirtschaftlichem Druck. Beim Continental-Lkw-Presseabend des deutschen Reifenersatzgeschäftes vergangene Woche in Hannover umriss Mirco Brodthage, Leiter des entsprechenden Bereichs bei dem Hersteller in Deutschland, die Lage des Güterverkehrs – und zeigte auf, welchen Beitrag ein konsequentes Reifenmanagement für Wirtschaftlichkeit, Sicherheit und Ressourcenschonung leisten kann. Für Speditionen und Logistikdienstleister lautet die tägliche Kernfrage, wie sich der Betrieb wirtschaftlich organisieren lässt, ohne Abstriche bei Sicherheit und Zuverlässigkeit zu machen – eine Frage, auf die Continental Antworten parat hat.",
+    "published_at": "2026-12-08T07:54:38+00:00",
+    "sent_at": "2026-12-12T08:19:07.454680+00:00",
+    "message_id": 232,
+    "dedup_keys": [
+      "title:branche unter druck continental bietet antworten beim lkw-presseabend",
+      "title_tokens:antworten beim bietet branche druck presseabend unter",
+      "url:https://reifenpresse.de/2026/12/08/branche-unter-druck-continental-bietet-antworten-beim-lkw-presseabend"
+    ]
+  },
+  {
+    "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/continental-aktie-erhaelt-bmw-freigaben-fuer-neuen-i3/70662386",
+    "title": "Continental-Aktie erhält BMW-Freigaben für neuen i3",
+    "source_name": "ad-hoc-news.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental-Aktie erhält BMW-Freigaben für neuen i3 ad-hoc-news.de Continental-Aktie erhält Erstausrüstungsfreigaben für mehrere Reifenlinien des neuen BMW i3. BMW emp",
+    "summary_de": "",
+    "article_text": "Continental-Aktie erhält Erstausrüstungsfreigaben für mehrere Reifenlinien des neuen BMW i3. BMW emp",
+    "published_at": "2026-12-10T08:31:00+00:00",
+    "sent_at": "2026-12-12T08:19:10.812804+00:00",
+    "message_id": 233,
+    "dedup_keys": [
+      "title:continental-aktie erhält bmw-freigaben für neuen i3",
+      "title_tokens:aktie erhält freigaben neuen",
+      "url:https://ad-hoc-news.de/boerse/news/corporate-news/continental-aktie-erhaelt-bmw-freigaben-fuer-neuen-i3/70662386"
+    ]
   }
 ]
