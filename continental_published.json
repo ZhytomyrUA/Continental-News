@@ -4090,5 +4090,137 @@
       "title_tokens:across countries crosscontact explorer horn mike puts test three with",
       "url:https://en.antaranews.com/amp/news/448719/continental-puts-crosscontact-a-t-to-the-test-across-three-countries-with-explorer-mike-horn"
     ]
+  },
+  {
+    "article_url": "https://theherald.co.za/opinion/columnists/2026-12-15-when-bay-celebration-and-plant-closure-share-the-same-road/",
+    "title": "Why Volkswagen's milestone and Continental's closure expose South Africa's shallow industrial policy | The Herald",
+    "source_name": "HeraldLIVE",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Why Volkswagen's milestone and Continental's closure expose South Africa's shallow industrial policy HeraldLIVE As Volkswagen marks 75 years in Kariega, the looming closure of Continental's tyre factory in Gqeberha exposes critical vulnerabilities in South Africa's shallow automot…",
+    "summary_de": "",
+    "article_text": "As Volkswagen marks 75 years in Kariega, the looming closure of Continental's tyre factory in Gqeberha exposes critical vulnerabilities in South Africa's shallow automot…",
+    "published_at": "2026-12-15T08:15:52+00:00",
+    "sent_at": "2026-12-16T17:47:52.105666+00:00",
+    "message_id": 245,
+    "dedup_keys": [
+      "title:why volkswagen's milestone and continental's closure expose south africa's shallow industrial policy the herald",
+      "title_tokens:africa closure expose herald industrial milestone policy shallow south volkswagen",
+      "url:https://theherald.co.za/opinion/columnists/2026-12-15-when-bay-celebration-and-plant-closure-share-the-same-road"
+    ]
+  },
+  {
+    "article_url": "https://traktuell.at/news/continental-reifenproduktion-kohle-schweroel-klimaschutz/",
+    "title": "TRAKTUELL | Continental: Reifenproduktion ohne Kohle und Schweröl",
+    "source_name": "Traktuell",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental: Reifenproduktion ohne Kohle und Schweröl Traktuell Seit Jänner 2026 verzichtet Continental in sämtlichen Reifenwerken auf den Einsatz von Kohle und Schweröl. Gegenüber 2019 konnte der Hersteller die…",
+    "summary_de": "",
+    "article_text": "Seit Jänner 2026 verzichtet Continental in sämtlichen Reifenwerken auf den Einsatz von Kohle und Schweröl. Gegenüber 2019 konnte der Hersteller die…",
+    "published_at": "2026-12-14T15:00:00+00:00",
+    "sent_at": "2026-12-16T17:47:54.784404+00:00",
+    "message_id": 246,
+    "dedup_keys": [
+      "title:traktuell continental reifenproduktion ohne kohle und schweröl",
+      "title_tokens:kohle ohne reifenproduktion schweröl traktuell",
+      "url:https://traktuell.at/news/continental-reifenproduktion-kohle-schweroel-klimaschutz"
+    ]
+  },
+  {
+    "article_url": "https://extra.orf.at/play-story/werbung/adventkalender-13/13-fenster158.html",
+    "title": "13. Dezember: Continental Reifen - Eine Klasse für sich - extra.ORF.at",
+    "source_name": "ORF",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [
+      "results"
+    ],
+    "event_key": "",
+    "summary": "13. Dezember: Continental Reifen - Eine Klasse für sich ORF extra.ORF.at: Das gewisse Extra für das ORF-Publikum: Rezepte zum Nachkochen, Service-Informationen, attraktive Gewinnspiele und interaktive Inhalte. Fernsehen zum Mitmachen!",
+    "summary_de": "",
+    "article_text": "extra.ORF.at: Das gewisse Extra für das ORF-Publikum: Rezepte zum Nachkochen, Service-Informationen, attraktive Gewinnspiele und interaktive Inhalte. Fernsehen zum Mitmachen!",
+    "published_at": "2026-12-11T02:54:45+00:00",
+    "sent_at": "2026-12-16T17:47:57.561379+00:00",
+    "message_id": 247,
+    "dedup_keys": [
+      "title:13 dezember continental reifen - eine klasse für sich - extra orf at",
+      "title_tokens:dezember eine extra klasse reifen sich",
+      "url:https://extra.orf.at/play-story/werbung/adventkalender-13/13-fenster158.html"
+    ]
+  },
+  {
+    "article_url": "https://www.mk.co.kr/en/business/12234367",
+    "title": "“High-Load Capability, Noise Reduction” ... Continental AG Supplies Tires for the Mercedes-AMG Electric CLA - MK",
+    "source_name": "매일경제",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "“High-Load Capability, Noise Reduction” ... Continental AG Supplies Tires for the Mercedes-AMG Electric CLA 매일경제 Continental Tires announced on the 15th that it will supply its ultra-high-performance (UHP) SportContact 7 tires as original equipment (OE) for Mercedes-AMG’s new high-performance electric vehicle, t..",
+    "summary_de": "",
+    "article_text": "Continental Tires announced on the 15th that it will supply its ultra-high-performance (UHP) SportContact 7 tires as original equipment (OE) for Mercedes-AMG’s new high-performance electric vehicle, t..",
+    "published_at": "2026-12-15T00:49:01+00:00",
+    "sent_at": "2026-12-16T17:48:03.812515+00:00",
+    "message_id": 248,
+    "dedup_keys": [
+      "title:high-load capability noise reduction continental ag supplies tires for the mercedes-amg electric cla - mk",
+      "title_tokens:capability electric high load mercedes noise reduction supplies tires",
+      "url:https://mk.co.kr/en/business/12234367"
+    ]
+  },
+  {
+    "article_url": "https://www.starnewskorea.com/business-life/2026/12/03/2026120316214375292",
+    "title": "콘티넨탈타이어, 폭스바겐 전기 콘셉트카 '미션 이피션시' 1278km 주행 기록 만들어 냈다",
+    "source_name": "스타뉴스",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tires, Volkswagen Electric Concept Car 'Mission Efficiency' Achieves 1,278 km Driving Record 스타뉴스 Continental Tires announced on the 3rd that it contributed with customized concept tire technology to the achievement of a long-distance driving record by the Volkswagen electric concept car 'Mission Efficiency'.",
+    "summary_de": "",
+    "article_text": "콘티넨탈타이어가 폭스바겐 전기 콘셉트카 '미션 이피션시(Mission Efficiency)'의 장거리 주행 기록 달성에 맞춤형 콘셉트 타이어 기술로 기여했다고 3일 밝혔다. 콘티넨탈타이어는 폭스바겐과 공동 개발한 저회전저항 타이어를 적용해 전기차 에너지 소비를 줄이고 전비 효율을 높이는 데 핵심 역할을 했다고 설명했다.",
+    "published_at": "2026-12-03T07:40:00+00:00",
+    "sent_at": "2026-12-16T17:48:07.008136+00:00",
+    "message_id": 249,
+    "dedup_keys": [
+      "title:콘티넨탈타이어 폭스바겐 전기 콘셉트카 '미션 이피션시' 1278km 주행 기록 만들어 냈다",
+      "title_tokens:1278km 이피션시 콘셉트카 콘티넨탈타이어 폭스바겐",
+      "url:https://starnewskorea.com/business-life/2026/12/03/2026120316214375292"
+    ]
   }
 ]
